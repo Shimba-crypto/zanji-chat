@@ -117,8 +117,13 @@ export default function App() {
       case '/who':
         addSystemMessage(`Online users: ${[...onlineUsers, username || 'Anonymous'].join(', ')}`);
         break;
+      case '/debug':
+        addSystemMessage(`Connection State: ${connectionStatus}`);
+        addSystemMessage(`Supabase: ${supabase ? 'Initialized' : 'NULL'}`);
+        addSystemMessage(`URL Source: ${import.meta.env.VITE_SUPABASE_URL ? 'ENV' : 'FALLBACK'}`);
+        break;
       case '/help':
-        addSystemMessage('Available commands: /clear, /who, /help, /login <name>, /schema');
+        addSystemMessage('Available commands: /clear, /who, /help, /login <name>, /schema, /debug, /auth');
         break;
       case '/login':
         if (parts[1]) {
