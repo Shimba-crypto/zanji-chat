@@ -33,7 +33,7 @@ export default function App() {
       id: 'welcome',
       created_at: new Date().toISOString(),
       username: 'SYSTEM',
-      content: 'Welcome to CyberTerminal v1.0. Connection established. Type /help for commands.'
+      content: 'Welcome to ZANJI_CHAT_CORE v1.2. Local node synchronized. Type /help for assistance.'
     };
     
     if (!supabase) {
@@ -200,7 +200,7 @@ export default function App() {
           className="max-w-md w-full border border-terminal-green/30 p-8 terminal-border-glow"
         >
           <TerminalIcon className="w-12 h-12 mx-auto mb-4" />
-          <h1 className="text-2xl font-bold uppercase tracking-widest mb-2 terminal-glow">Access Required</h1>
+          <h1 className="text-2xl font-bold uppercase tracking-widest mb-2 terminal-glow">Zanji Access Required</h1>
           <p className="text-sm opacity-60 mb-6 font-mono">Initialize user identity to enter the mainframe.</p>
           <form onSubmit={(e) => {
             e.preventDefault();
@@ -232,7 +232,7 @@ export default function App() {
       <header className="flex justify-between items-center mb-4 border-b border-terminal-green/20 pb-2">
         <div className="flex items-center gap-2">
           <TerminalIcon className="w-4 h-4" />
-          <span className="text-xs uppercase font-bold tracking-widest">Mainframe_v1.0</span>
+          <span className="text-xs uppercase font-bold tracking-widest">Zanji_Core_v1.2</span>
         </div>
         <div className="flex gap-4 items-center">
           <div className="flex items-center gap-1 text-[10px]">

@@ -1,6 +1,6 @@
 {
-  "name": "CyberTerminal Chat",
-  "description": "A high-contrast, real-time cyber terminal chat application powered by Supabase.",
+  "name": "Zanji Chat",
+  "description": "A high-performance, real-time terminal chat application. Accessing the decentralized communication grid.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }
