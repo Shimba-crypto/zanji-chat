@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --color-terminal-green: #33ff00;
+  --color-terminal-bg: #0d0d0d;
+}
+
+@layer base {
+  body {
+    @apply bg-terminal-bg text-terminal-green font-mono selection:bg-terminal-green selection:text-terminal-bg;
+  }
+}
+
+@layer utilities {
+  .terminal-glow {
+    text-shadow: 0 0 5px rgba(51, 255, 0, 0.7);
+  }
+  .terminal-border-glow {
+    box-shadow: 0 0 10px rgba(51, 255, 0, 0.3);
+  }
+}

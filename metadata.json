@@ -1,0 +1,6 @@
+{
+  "name": "CyberTerminal Chat",
+  "description": "A high-contrast, real-time cyber terminal chat application powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
